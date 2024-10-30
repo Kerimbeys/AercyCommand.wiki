@@ -1,0 +1,1 @@
+### Bu komutlar kick.com/aercy kanalına aittir. Yapımcı Kerimbeys (Oyuncaz)
